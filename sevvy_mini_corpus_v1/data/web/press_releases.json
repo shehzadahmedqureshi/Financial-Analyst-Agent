@@ -1,0 +1,38 @@
+[
+  {
+    "id": "web1",
+    "date": "2025-01-15",
+    "title": "European SaaS Market Outlook 2025–2027",
+    "body": "Analysts expect the EU SaaS market to grow at about 10% CAGR between 2025 and 2027, driven by AI/automation adoption among SMEs."
+  },
+  {
+    "id": "web2",
+    "date": "2024-07-30",
+    "title": "AlphaSoft Expands Into the Nordics",
+    "body": "AlphaSoft announced expansion into Sweden and Norway and reported strong channel sales momentum."
+  },
+  {
+    "id": "web3",
+    "date": "2025-02-10",
+    "title": "Conflicting Report on Company X Revenues",
+    "body": "A blog incorrectly claimed Company X’s 2023 revenues were only 400m EUR. This contradicts audited internal figures."
+  },
+  {
+    "id": "web4",
+    "date": "2025-03-12",
+    "title": "GDPR Enforcement Heats Up",
+    "body": "EU regulators increased audits on SaaS data processors, especially around AI add-ons. Vendors expect modest compliance costs."
+  },
+  {
+    "id": "web5",
+    "date": "2025-04-02",
+    "title": "Macro Snapshot: EU Software Spending 2025",
+    "body": "Forecasts indicate steady growth in EU software budgets, aligning with a 10% CAGR outlook for SaaS 2025–2027."
+  },
+  {
+    "id": "web6",
+    "date": "2025-05-20",
+    "title": "Hiring Signals at Company X",
+    "body": "Company X posted roles for Senior Data Engineer and Customer Success Lead in Munich—suggesting DACH expansion."
+  }
+]

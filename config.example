@@ -1,0 +1,20 @@
+# Configuration Options
+# Copy this file to config.py and modify as needed
+
+# Groq Model Configuration
+GROQ_MODEL = "mixtral-8x7b-32768"  # Alternative: "llama3.1-8b-instant"
+
+# Retrieval Configuration  
+USE_HYBRID_RETRIEVAL = True  # Set to False to use TF-IDF only
+
+# API Configuration
+API_HOST = "0.0.0.0"
+API_PORT = 8000
+
+# Chunking Configuration
+CHUNK_SIZE = 800
+CHUNK_OVERLAP = 120
+
+# Hybrid Scoring Weights
+SEMANTIC_WEIGHT = 0.7
+TFIDF_WEIGHT = 0.3

@@ -1,0 +1,4 @@
+Notes
+- Company X fiscal year ends Dec 31; figures in EUR (millions).
+- Some older board decks show USD; use FX 1 EUR = 1.07 USD for 2023 comparisons.
+- 2020–2021 had COVID discounts impacting services revenue.

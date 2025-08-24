@@ -1,0 +1,14 @@
+[
+  {
+    "id": "int1",
+    "date": "2024-02-12",
+    "speaker": "Head of RevOps (Customer)",
+    "text": "Churn dropped from about 18% in 2022 to roughly 12% in 2023; early 2024 trending ~10%. Support quality and SSO features helped retention."
+  },
+  {
+    "id": "int2",
+    "date": "2024-03-05",
+    "speaker": "CIO (Customer)",
+    "text": "We accepted the Oct 2023 price uplift; value justified by rollout of analytics dashboards."
+  }
+]
