@@ -1,4 +1,4 @@
-## Mini Analyst Agent
+## Financial Analyst Agent
 
 FastAPI service powered by LangGraph to answer due-diligence questions grounded in a local mini-corpus.
 
